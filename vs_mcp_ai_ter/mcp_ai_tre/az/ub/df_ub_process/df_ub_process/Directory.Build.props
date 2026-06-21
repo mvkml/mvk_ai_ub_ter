@@ -1,0 +1,12 @@
+<Project>
+  <PropertyGroup>
+    <!--
+      Redirect obj to TEMP to avoid Windows MAX_PATH (260 chars).
+      Root cause: df_ub_process\df_ub_process\df_ub_process\obj\Debug\net8.0\WorkerExtensions\...
+      puts Microsoft.Azure.Cosmos transitive DLLs at 263 chars (3 over limit).
+      Must be set here (Directory.Build.props), not in .csproj, so MSBuild picks it up
+      before Microsoft.Common.props is imported.
+    -->
+    <BaseIntermediateOutputPath>$(TEMP)\dfu_ubp\obj\</BaseIntermediateOutputPath>
+  </PropertyGroup>
+</Project>

@@ -1,0 +1,75 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\v\\v\\learn\\lv_python\\git\\mvk_ai_ub_ter\\git\\mvk_ai_ub_ter\\vs_mcp_ai_ter\\mcp_ai_tre\\az\\ub\\df_ub_process\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{849B136F-A215-4E89-9B6C-8F9FBF90FAD6}|df_ub_process\\df_ub_process.csproj|c:\\v\\v\\learn\\lv_python\\git\\mvk_ai_ub_ter\\git\\mvk_ai_ub_ter\\vs_mcp_ai_ter\\mcp_ai_tre\\az\\ub\\df_ub_process\\df_ub_process\\triggers\\blobuploadtrigger.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{849B136F-A215-4E89-9B6C-8F9FBF90FAD6}|df_ub_process\\df_ub_process.csproj|solutionrelative:df_ub_process\\triggers\\blobuploadtrigger.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{849B136F-A215-4E89-9B6C-8F9FBF90FAD6}|df_ub_process\\df_ub_process.csproj|c:\\v\\v\\learn\\lv_python\\git\\mvk_ai_ub_ter\\git\\mvk_ai_ub_ter\\vs_mcp_ai_ter\\mcp_ai_tre\\az\\ub\\df_ub_process\\df_ub_process\\orchestrators\\ubclaimorchestrator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{849B136F-A215-4E89-9B6C-8F9FBF90FAD6}|df_ub_process\\df_ub_process.csproj|solutionrelative:df_ub_process\\orchestrators\\ubclaimorchestrator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{849B136F-A215-4E89-9B6C-8F9FBF90FAD6}|df_ub_process\\df_ub_process.csproj|c:\\v\\v\\learn\\lv_python\\git\\mvk_ai_ub_ter\\git\\mvk_ai_ub_ter\\vs_mcp_ai_ter\\mcp_ai_tre\\az\\ub\\df_ub_process\\df_ub_process\\local.settings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{849B136F-A215-4E89-9B6C-8F9FBF90FAD6}|df_ub_process\\df_ub_process.csproj|solutionrelative:df_ub_process\\local.settings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:4:0:{dcc4ea97-1c0c-482b-b205-e541c0df9728}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "BlobUploadTrigger.cs",
+              "DocumentMoniker": "C:\\v\\v\\learn\\lv_python\\git\\mvk_ai_ub_ter\\git\\mvk_ai_ub_ter\\vs_mcp_ai_ter\\mcp_ai_tre\\az\\ub\\df_ub_process\\df_ub_process\\Triggers\\BlobUploadTrigger.cs",
+              "RelativeDocumentMoniker": "df_ub_process\\Triggers\\BlobUploadTrigger.cs",
+              "ToolTip": "C:\\v\\v\\learn\\lv_python\\git\\mvk_ai_ub_ter\\git\\mvk_ai_ub_ter\\vs_mcp_ai_ter\\mcp_ai_tre\\az\\ub\\df_ub_process\\df_ub_process\\Triggers\\BlobUploadTrigger.cs",
+              "RelativeToolTip": "df_ub_process\\Triggers\\BlobUploadTrigger.cs",
+              "ViewState": "AQIAAAcAAAAAAAAAAAAAABAAAAAUAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-01T19:33:37.459Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "UbClaimOrchestrator.cs",
+              "DocumentMoniker": "C:\\v\\v\\learn\\lv_python\\git\\mvk_ai_ub_ter\\git\\mvk_ai_ub_ter\\vs_mcp_ai_ter\\mcp_ai_tre\\az\\ub\\df_ub_process\\df_ub_process\\Orchestrators\\UbClaimOrchestrator.cs",
+              "RelativeDocumentMoniker": "df_ub_process\\Orchestrators\\UbClaimOrchestrator.cs",
+              "ToolTip": "C:\\v\\v\\learn\\lv_python\\git\\mvk_ai_ub_ter\\git\\mvk_ai_ub_ter\\vs_mcp_ai_ter\\mcp_ai_tre\\az\\ub\\df_ub_process\\df_ub_process\\Orchestrators\\UbClaimOrchestrator.cs",
+              "RelativeToolTip": "df_ub_process\\Orchestrators\\UbClaimOrchestrator.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAYAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-01T19:32:26.715Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "local.settings.json",
+              "DocumentMoniker": "C:\\v\\v\\learn\\lv_python\\git\\mvk_ai_ub_ter\\git\\mvk_ai_ub_ter\\vs_mcp_ai_ter\\mcp_ai_tre\\az\\ub\\df_ub_process\\df_ub_process\\local.settings.json",
+              "RelativeDocumentMoniker": "df_ub_process\\local.settings.json",
+              "ToolTip": "C:\\v\\v\\learn\\lv_python\\git\\mvk_ai_ub_ter\\git\\mvk_ai_ub_ter\\vs_mcp_ai_ter\\mcp_ai_tre\\az\\ub\\df_ub_process\\df_ub_process\\local.settings.json",
+              "RelativeToolTip": "df_ub_process\\local.settings.json",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-06-01T19:32:12.233Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

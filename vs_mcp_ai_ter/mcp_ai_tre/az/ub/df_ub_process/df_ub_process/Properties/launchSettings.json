@@ -1,0 +1,9 @@
+{
+  "profiles": {
+    "df_ub_process": {
+      "commandName": "Project",
+      "commandLineArgs": "--port 7165",
+      "launchBrowser": false
+    }
+  }
+}
